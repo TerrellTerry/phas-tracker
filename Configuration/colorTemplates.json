@@ -1,0 +1,17 @@
+[
+  { "name": "Red", "color": "#e74c3c" },
+  { "name": "Blue", "color": "#3498db" },
+  { "name": "Purple", "color": "#9b59b6" },
+  { "name": "Green", "color": "#2ecc71" },
+  { "name": "Orange", "color": "#f39c12" },
+  { "name": "Teal", "color": "#1abc9c" },
+  { "name": "Pink", "color": "#e91e63" },
+  { "name": "Yellow", "color": "#f1c40f" },
+  { "name": "Cyan", "color": "#00bcd4" },
+  { "name": "Indigo", "color": "#3f51b5" },
+  { "name": "Lime", "color": "#8bc34a" },
+  { "name": "Amber", "color": "#ffc107" },
+  { "name": "Deep Orange", "color": "#ff5722" },
+  { "name": "Light Blue", "color": "#03a9f4" },
+  { "name": "Deep Purple", "color": "#673ab7" }
+]

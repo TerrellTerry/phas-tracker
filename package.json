@@ -1,0 +1,67 @@
+{
+  "name": "phasmophobia-evidence-tracker",
+  "version": "1.0.0",
+  "description": "Phasmophobia Evidence Tracker - Select evidences and find matching ghosts",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder",
+    "build:win": "electron-builder --win",
+    "build:mac": "electron-builder --mac",
+    "build:linux": "electron-builder --linux",
+    "publish": "electron-builder --publish always"
+  },
+  "keywords": [
+    "phasmophobia",
+    "ghost",
+    "evidence",
+    "tracker"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.phasmophobia.evidencetracker",
+    "productName": "Phasmophobia Evidence Tracker",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*",
+      "!dist/**"
+    ],
+    "extraResources": [
+      {
+        "from": "Configuration",
+        "to": "Configuration",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "icon": "icon.png",
+    "publish": {
+      "provider": "github",
+      "owner": "TerrellTerry",
+      "repo": "Phas-Tracker"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "mac": {
+      "target": "dmg"
+    },
+    "linux": {
+      "target": "AppImage"
+    }
+  },
+  "dependencies": {
+    "electron-updater": "^6.1.7",
+    "firebase": "^12.7.0"
+  }
+}
+W

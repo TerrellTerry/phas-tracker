@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In with Google</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      color: #e6e6e6;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+    .auth-container {
+      background: #252542;
+      border-radius: 16px;
+      padding: 2rem;
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    }
+    h1 { margin-bottom: 0.5rem; font-size: 1.5rem; }
+    p { color: #a0a0a0; margin-bottom: 1.5rem; }
+    .status {
+      margin-top: 1.5rem;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+    .status.loading { background: rgba(52, 152, 219, 0.2); color: #3498db; }
+    .status.error { background: rgba(231, 76, 60, 0.2); color: #e74c3c; }
+    .status.success { background: rgba(46, 204, 113, 0.2); color: #2ecc71; }
+  </style>
+</head>
+<body>
+  <div class="auth-container">
+    <h1>Sign In with Google</h1>
+    <p>Please sign in with your Google account</p>
+    <div id="status" class="status loading">Redirecting to Google...</div>
+  </div>
+
+  <script>
+    // This page will be replaced by Google OAuth redirect
+    // The actual auth happens in the main process by navigating to Google
+    const statusEl = document.getElementById('status');
+    
+    // Get config from URL params
+    const urlParams = new URLSearchParams(window.location.search);
+    const configStr = urlParams.get('config');
+    
+    if (!configStr) {
+      statusEl.textContent = 'Error: No config provided';
+      statusEl.className = 'status error';
+    } else {
+      statusEl.textContent = 'Redirecting to Google Sign-In...';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "emf5",
+    "name": "EMF Level 5",
+    "color": "#e74c3c"
+  },
+  {
+    "id": "spiritbox",
+    "name": "Spirit Box",
+    "color": "#3498db"
+  },
+  {
+    "id": "fingerprints",
+    "name": "Fingerprints",
+    "color": "#9b59b6"
+  },
+  {
+    "id": "ghostorb",
+    "name": "Ghost Orb",
+    "color": "#2ecc71"
+  },
+  {
+    "id": "ghostwriting",
+    "name": "Ghost Writing",
+    "color": "#f39c12"
+  },
+  {
+    "id": "freezing",
+    "name": "Freezing Temperatures",
+    "color": "#1abc9c"
+  },
+  {
+    "id": "dots",
+    "name": "D.O.T.S Projector",
+    "color": "#e91e63"
+  }
+]

@@ -1,0 +1,315 @@
+[
+  {
+    "id": "spirit",
+    "name": "Spirit",
+    "evidences": [
+      "emf5",
+      "spiritbox",
+      "ghostwriting"
+    ],
+    "tips": [
+      "Smudge sticks are very effective against Spirits, preventing them from hunting for 180 seconds instead of 90.",
+      "Spirits have no special abilities."
+    ]
+  },
+  {
+    "id": "wraith",
+    "name": "Wraith",
+    "evidences": [
+      "emf5",
+      "spiritbox",
+      "dots"
+    ],
+    "tips": [
+      "Wraiths can teleport to players, generating an EMF reading at their location.",
+      "Wraiths will not step in salt."
+    ]
+  },
+  {
+    "id": "phantom",
+    "name": "Phantom",
+    "evidences": [
+      "spiritbox",
+      "fingerprints",
+      "dots"
+    ],
+    "tips": [
+      "Taking a photo of a Phantom will cause it to disappear temporarily.",
+      "Phantoms are less visible during hunts."
+    ]
+  },
+  {
+    "id": "poltergeist",
+    "name": "Poltergeist",
+    "evidences": [
+      "spiritbox",
+      "fingerprints",
+      "ghostwriting"
+    ],
+    "tips": [
+      "Poltergeists can throw multiple objects at once.",
+      "In empty rooms, Poltergeists are less powerful."
+    ]
+  },
+  {
+    "id": "banshee",
+    "name": "Banshee",
+    "evidences": [
+      "fingerprints",
+      "ghostorb",
+      "dots"
+    ],
+    "tips": [
+      "Banshees target one player at a time.",
+      "Crucifix has an increased range against Banshees (5m vs 3m)."
+    ]
+  },
+  {
+    "id": "jinn",
+    "name": "Jinn",
+    "evidences": [
+      "emf5",
+      "fingerprints",
+      "freezing"
+    ],
+    "tips": [
+      "Jinns move faster when the breaker is on and they see their target.",
+      "Turning off the breaker prevents the Jinn from using its ability."
+    ]
+  },
+  {
+    "id": "mare",
+    "name": "Mare",
+    "evidences": [
+      "spiritbox",
+      "ghostorb",
+      "ghostwriting"
+    ],
+    "tips": [
+      "Mares have a higher chance to hunt in the dark.",
+      "Mares cannot turn on lights."
+    ]
+  },
+  {
+    "id": "revenant",
+    "name": "Revenant",
+    "evidences": [
+      "ghostorb",
+      "ghostwriting",
+      "freezing"
+    ],
+    "tips": [
+      "Revenants move very fast when they see a player during a hunt.",
+      "Revenants are very slow when not chasing a player."
+    ]
+  },
+  {
+    "id": "shade",
+    "name": "Shade",
+    "evidences": [
+      "emf5",
+      "ghostwriting",
+      "freezing"
+    ],
+    "tips": [
+      "Shades are less likely to hunt when multiple players are nearby.",
+      "Shades are very shy and less active when players are grouped."
+    ]
+  },
+  {
+    "id": "demon",
+    "name": "Demon",
+    "evidences": [
+      "fingerprints",
+      "ghostwriting",
+      "freezing"
+    ],
+    "tips": [
+      "Demons can hunt more often than other ghosts.",
+      "Smudge sticks are less effective against Demons (60 seconds vs 90)."
+    ]
+  },
+  {
+    "id": "yurei",
+    "name": "Yurei",
+    "evidences": [
+      "ghostorb",
+      "freezing",
+      "dots"
+    ],
+    "tips": [
+      "Smudging a Yurei will trap it in its room for a while.",
+      "Yureis can close doors rapidly, draining sanity."
+    ]
+  },
+  {
+    "id": "oni",
+    "name": "Oni",
+    "evidences": [
+      "emf5",
+      "freezing",
+      "dots"
+    ],
+    "tips": [
+      "Onis are more active when players are nearby.",
+      "Onis cannot perform the \"ghost mist\" event."
+    ]
+  },
+  {
+    "id": "yokai",
+    "name": "Yokai",
+    "evidences": [
+      "spiritbox",
+      "ghostorb",
+      "dots"
+    ],
+    "tips": [
+      "Yokais can hunt at higher sanity when players are talking nearby.",
+      "Yokais can only hear voices close to them during hunts."
+    ]
+  },
+  {
+    "id": "hantu",
+    "name": "Hantu",
+    "evidences": [
+      "fingerprints",
+      "ghostorb",
+      "freezing"
+    ],
+    "tips": [
+      "Hantus move faster in cold rooms.",
+      "You can see freezing breath from a Hantu during hunts in cold rooms."
+    ]
+  },
+  {
+    "id": "goryo",
+    "name": "Goryo",
+    "evidences": [
+      "emf5",
+      "fingerprints",
+      "dots"
+    ],
+    "tips": [
+      "Goryos can only be seen on D.O.T.S through a video camera.",
+      "Goryos rarely leave their ghost room."
+    ]
+  },
+  {
+    "id": "myling",
+    "name": "Myling",
+    "evidences": [
+      "emf5",
+      "fingerprints",
+      "ghostwriting"
+    ],
+    "tips": [
+      "Mylings are quieter during hunts.",
+      "You can only hear a Myling's footsteps when very close."
+    ]
+  },
+  {
+    "id": "onryo",
+    "name": "Onryo",
+    "evidences": [
+      "spiritbox",
+      "ghostorb",
+      "freezing"
+    ],
+    "tips": [
+      "Onryos can hunt when blowing out flames.",
+      "Flames act as a crucifix against Onryos."
+    ]
+  },
+  {
+    "id": "twins",
+    "name": "The Twins",
+    "evidences": [
+      "emf5",
+      "spiritbox",
+      "freezing"
+    ],
+    "tips": [
+      "The Twins can interact with the environment simultaneously.",
+      "One twin is faster, one is slower during hunts."
+    ]
+  },
+  {
+    "id": "raiju",
+    "name": "Raiju",
+    "evidences": [
+      "emf5",
+      "ghostorb",
+      "dots"
+    ],
+    "tips": [
+      "Raijus move faster near active electronics.",
+      "Raijus can disrupt electronics from further away."
+    ]
+  },
+  {
+    "id": "obake",
+    "name": "Obake",
+    "evidences": [
+      "emf5",
+      "fingerprints",
+      "ghostorb"
+    ],
+    "tips": [
+      "Obakes can leave unique 6-fingered fingerprints.",
+      "Obakes have a chance to not leave fingerprints."
+    ]
+  },
+  {
+    "id": "mimic",
+    "name": "The Mimic",
+    "evidences": [
+      "spiritbox",
+      "fingerprints",
+      "freezing",
+      "ghostorb"
+    ],
+    "tips": [
+      "The Mimic can copy other ghost behaviors.",
+      "The Mimic always shows Ghost Orbs as a fourth evidence."
+    ]
+  },
+  {
+    "id": "moroi",
+    "name": "Moroi",
+    "evidences": [
+      "spiritbox",
+      "ghostwriting",
+      "freezing"
+    ],
+    "tips": [
+      "Morois curse players through Spirit Box or parabolic mic.",
+      "Morois move faster at lower average sanity."
+    ]
+  },
+  {
+    "id": "deogen",
+    "name": "Deogen",
+    "evidences": [
+      "spiritbox",
+      "ghostwriting",
+      "dots"
+    ],
+    "tips": [
+      "Deogens always know where players are.",
+      "Deogens move very slowly when close to their target."
+    ]
+  },
+  {
+    "id": "thaye",
+    "name": "Thaye",
+    "evidences": [
+      "ghostorb",
+      "ghostwriting",
+      "dots"
+    ],
+    "tips": [
+      "Thayes age over time, becoming less active.",
+      "Young Thayes are very active and can hunt at high sanity."
+    ]
+  }
+]
